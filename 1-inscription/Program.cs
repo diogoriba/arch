@@ -13,9 +13,9 @@ namespace _1_inscription
     {
         // Parts of it had special powers: this one seemed to determine what was the starting point of the spell
         static void Main(string[] args)
-        // Everything between these { } runes seemed like the where the spell would start
+        // Everything between these { } seemed like the where the spell would start
         {
-            // The runes separated by dots indicated access: they were trying to access...
+            // The symbols separated by dots indicated access: they were trying to access...
             // The Console class hidden inside the System namespace...
             // The WriteLine function hidden inside the Console class...
             // And the () indicated that the contents of the WriteLine function should be executed
@@ -23,7 +23,7 @@ namespace _1_inscription
             // and the ; at the end looked like ancient convention: every spell ended with it
             System.Console.WriteLine("Abandon all hope, ye who enter here.");
 
-            // If i repeated the same runes, could i get the inscription to show up twice?
+            // If i repeated the same instructions, could i get the inscription to show up twice?
             // If i changed the value inside the (), could i get the inscription to change?
         }
     }
