@@ -5,10 +5,11 @@ namespace _6_chasm
     internal class Program
     {
         // Oh? This is what they called a FUNCTION DECLARATION
-        // `static` is there so that this can be invoked from the Main function below which is also static. they match!
-        // `int` indicates that wherever this function executes, it gives us back an integer number
-        // The parenthesis next to it are empty, which means it requires no external parameters to run.
+        // So this must be how the other functions we used like Console.ReadLine were created!!
         static int ReadMind()
+            // `static` is there so that this can be invoked from the Main function below which is also static. they match!
+            // `int` indicates that wherever this function executes, it gives us back an integer number
+            // The parenthesis next to it are empty, which means it requires no external parameters to run.
         {
             // All of this is very similar to what we've seen before, just moved to a separate function declaration
             int number = 0;
@@ -58,6 +59,11 @@ namespace _6_chasm
 
             // What if i think of a NEGATIVE number? How many times does the echo happen?
             // Or if i go with a DECIMAL number like 3.14? Can it be *PARSED* into an integer number?
+
+            // There's an interesting part: it declares an `int number;` in the function declaration for ReadMind,
+            // but it declares `int number;` again in the Main function...
+            // I thought you couldn't declare the same symbol twice.
+            // Maybe there's something at play? I read something about "variable scope" for C# that might explain it.
         }
     }
 }
