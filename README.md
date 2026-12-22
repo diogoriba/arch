@@ -8,7 +8,7 @@ Go through the code, and unearth the ancient power words, figuring out what they
 
 ## Setup
 
-1) Download Visual Studio Community edition (it's free and a great tool).
+1) Download [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/) (it's free and a great tool).
 2) Install it with the C# application development modules.
 3) Download this github repository as a zip file
 4) Open the `arch.slnx` file in Visual Studio
@@ -25,4 +25,7 @@ The adventure is split into chapters, each one teaching you a new concept. To st
 
 3) To execute the program, press F5 or the ▶ Start button in the toolbar at the top
 
-Read the comments the explorer left behind in each exercise, try to understand what is happening. Feel free to edit the code, don't get scared to break the programs and make them not work anymore: You can always download this repository again and start fresh at any time.
+## How to play/study
+
+Read the comments the explorer left behind in each exercise, try to understand what is happening. 
+Feel free to edit the code, don't get scared to break the programs and make them not work anymore: You can always download this repository again and start fresh at any time.
