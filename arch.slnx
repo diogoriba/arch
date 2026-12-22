@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="1-inscription/1-inscription.csproj" />
+  <Project Path="2-echo/2-echo.csproj" />
+  <Project Path="3-chasm/3-mindReading.csproj" />
+  <Project Path="4-mindReading2/4-mindReading2.csproj" />
+  <Project Path="5-chasm/6-chasm.csproj" />
+  <Project Path="5-mindReading3/5-mindReading3.csproj" />
+</Solution>
