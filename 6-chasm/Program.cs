@@ -4,15 +4,19 @@ namespace _6_chasm
 {
     internal class Program
     {
-        static void Main(string[] args)
+        // Oh? This is what they called a FUNCTION DECLARATION
+        // `static` is there so that this can be invoked from the Main function below which is also static. they match!
+        // `int` indicates that wherever this function executes, it gives us back an integer number
+        // The parenthesis next to it are empty, which means it requires no external parameters to run.
+        static int ReadMind()
         {
-            // This all looks very similar to the mind reading runes...
+            // All of this is very similar to what we've seen before, just moved to a separate function declaration
             int number = 0;
             string numberText = "";
             bool isNumber = false;
 
-            // Oh, it omits the `System` part before `Console`, because it has "using System;" at the top
-            // So `System` is implied.
+            // It omits the `System.` because of the "using System;" at the start
+            // So everything that is inside the System namespace can be accessed without having to type `System.` before it!!
             Console.WriteLine("There's a chasm ahead. It seems sentient. It pierces your mind searching for a number... ");
 
             while (isNumber == false)
@@ -29,12 +33,21 @@ namespace _6_chasm
                 }
             }
 
+            return number;
+        }
+
+        static void Main(string[] args)
+        {
+            int number = ReadMind(); // We're invoking the ReadMind function here.
+                                     // It will return the number it read from us typing in, and put it in the `number` variable.
+            
+            // This is also very similar to the echo we seen before
             string echo;
             Console.WriteLine("You approach the chasm and yell: ");
             echo = Console.ReadLine();
             Console.WriteLine("And you hear back...");
 
-            // But here there's something new
+            // But here there's something NEW
             int counter = 0; // It starts a counter
             while (counter < number) // And repeats this block while counter is less than the number
             {
